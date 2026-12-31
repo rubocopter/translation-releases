@@ -1,0 +1,55 @@
+name: "Texto / traducci\u00f3n"
+description: "Errores de texto y traducci\u00f3n / Text and translation issues"
+title: "[translation] "
+labels: ["translation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Evita spoilers en el título. Avoid spoilers in the title.
+        No adjuntes archivos del juego ni partidas. Do not attach game files or saves.
+  - type: dropdown
+    id: project
+    attributes:
+      label: Proyecto / Project
+      options:
+        - "apollo-justice"
+        - "chaos-child"
+        - "chaos-head-noah"
+        - "fatal-frame-mobw"
+        - "fatal-frame-mol"
+        - "i-am-your-beast-vr"
+        - "phoenix-wright-ace-attorney-trilogy"
+        - "robotics-notes-dash"
+        - "robotics-notes-elite"
+        - "yakuza-kenzan"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versión / Version
+      placeholder: "v1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: scene
+    attributes:
+      label: Título, episodio o escena / Title, episode or scene
+      description: Usa nombres sin spoilers en el título de la incidencia.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Pasos para reproducir / Steps to reproduce
+      description: Describe el problema y el resultado esperado. Include expected and actual behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Captura opcional / Optional screenshot
+      description: Puedes adjuntar una captura con aviso de spoilers si hace falta.
+    validations:
+      required: false
