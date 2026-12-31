@@ -13,7 +13,7 @@ Las capturas son opcionales. No adjuntes partidas ni archivos del juego.
 
 ## Versionado
 
-Las etiquetas nuevas incluyen el proyecto, por ejemplo `apollo-justice-v0.1.0-beta.1`.
+Las etiquetas nuevas incluyen el proyecto, por ejemplo `kenzan-es-v0.1.0-rc.4`.
 Utiliza la URL de la versión de cada proyecto en el catálogo. La versión más
 reciente del repositorio completo no identifica la de cada juego.
 Las publicaciones anteriores permanecen en sus ubicaciones originales.
