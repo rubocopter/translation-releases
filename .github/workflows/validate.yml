@@ -1,4 +1,4 @@
-name: Validate public catalog
+name: Validar catálogo público
 on: [push, pull_request]
 permissions:
   contents: read

@@ -1,4 +1,4 @@
-name: Label issue project
+name: Etiquetar incidencias por proyecto
 on:
   issues:
     types: [opened, edited]
@@ -16,6 +16,6 @@ jobs:
             const fs = require('node:fs');
             const catalog = JSON.parse(fs.readFileSync('catalog.json','utf8'));
             const body = context.payload.issue.body || '';
-            const match = body.match(/### Proyecto \/ Project\s*\n\s*([a-z0-9-]+)/);
+            const match = body.match(/### Proyecto\s*\n\s*([a-z0-9-]+)/);
             if (!match || !catalog.projects.some(p => p.slug === match[1])) return;
             await github.rest.issues.addLabels({...context.repo, issue_number:context.issue.number, labels:['game:'+match[1]]});

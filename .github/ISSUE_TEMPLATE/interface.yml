@@ -1,17 +1,17 @@
 name: "Interfaz / gr\u00e1fico"
-description: "Problemas visuales y de interfaz / Visual and UI issues"
-title: "[interface] "
-labels: ["interface"]
+description: "Problemas visuales y de interfaz"
+title: "[interfaz] "
+labels: ["interfaz"]
 body:
   - type: markdown
     attributes:
       value: |
-        Evita spoilers en el título. Avoid spoilers in the title.
-        No adjuntes archivos del juego ni partidas. Do not attach game files or saves.
+        Evita spoilers en el título.
+        No adjuntes archivos del juego ni partidas.
   - type: dropdown
     id: project
     attributes:
-      label: Proyecto / Project
+      label: Proyecto
       options:
         - "apollo-justice"
         - "chaos-child"
@@ -29,28 +29,28 @@ body:
   - type: input
     id: version
     attributes:
-      label: Versión / Version
+      label: Versión
       placeholder: "v1.0.0"
     validations:
       required: true
   - type: input
     id: scene
     attributes:
-      label: Título, episodio o escena / Title, episode or scene
+      label: Título, episodio o escena
       description: Usa nombres sin spoilers en el título de la incidencia.
     validations:
       required: true
   - type: textarea
     id: reproduction
     attributes:
-      label: Pasos para reproducir / Steps to reproduce
-      description: Describe el problema y el resultado esperado. Include expected and actual behavior.
+      label: Pasos para reproducir
+      description: Describe el problema, el resultado esperado y el observado.
     validations:
       required: true
   - type: textarea
     id: screenshot
     attributes:
-      label: Captura opcional / Optional screenshot
+      label: Captura opcional
       description: Puedes adjuntar una captura con aviso de spoilers si hace falta.
     validations:
       required: false
