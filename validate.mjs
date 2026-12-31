@@ -12,7 +12,11 @@ for(const p of c.projects){
   assert(p.releaseUrl?.startsWith('https://github.com/rubocopter/'));
   assert(p.releaseUrl.endsWith('/releases/tag/'+p.tag));
   assert(p.downloadUrl?.startsWith(p.releaseUrl.replace('/tag/','/download/')+'/'));
-  if(p.source==='central') assert(p.tag.startsWith(p.slug+'-v'));
+  if(p.source==='central') {
+    assert(p.tag.startsWith((p.tagPrefix ?? p.slug)+'-v'));
+    assert.match(p.sha256,/^[a-f0-9]{64}$/);
+    assert(p.size>0);
+  }
 }
 for(const kind of ['translation','interface','installation']){
   const y=await readFile(new URL('./.github/ISSUE_TEMPLATE/'+kind+'.yml',import.meta.url),'utf8');

@@ -136,14 +136,28 @@
       "slug": "yakuza-kenzan",
       "siteSlug": "yakuza-kenzan-es",
       "title": "Yakuza Kenzan",
-      "version": "v0.1.0-rc.3",
-      "tag": "v0.1.0-rc.3",
-      "releaseUrl": "https://github.com/rubocopter/kenzan-es-release/releases/tag/v0.1.0-rc.3",
-      "downloadUrl": "https://github.com/rubocopter/kenzan-es-release/releases/download/v0.1.0-rc.3/Kenzan_ES_0.1.0-rc.3_Windows_x64.zip",
-      "asset": "Kenzan_ES_0.1.0-rc.3_Windows_x64.zip",
+      "version": "v0.1.0-rc.4",
+      "tag": "kenzan-es-v0.1.0-rc.4",
+      "releaseUrl": "https://github.com/rubocopter/translation-releases/releases/tag/kenzan-es-v0.1.0-rc.4",
+      "downloadUrl": "https://github.com/rubocopter/translation-releases/releases/download/kenzan-es-v0.1.0-rc.4/Kenzan_ES_0.1.0-rc.4_Windows_x64.zip",
+      "asset": "Kenzan_ES_0.1.0-rc.4_Windows_x64.zip",
       "beta": true,
-      "source": "legacy",
-      "nexusUrl": null
+      "source": "central",
+      "nexusUrl": null,
+      "tagPrefix": "kenzan-es",
+      "sha256": "f0fe524d3704221c7b056ea73d59e1a0952b0fd7da313a0a965f9423460259d7",
+      "size": 60067149,
+      "legacy": [
+        {
+          "version": "v0.1.0-rc.3",
+          "tag": "v0.1.0-rc.3",
+          "releaseUrl": "https://github.com/rubocopter/kenzan-es-release/releases/tag/v0.1.0-rc.3",
+          "downloadUrl": "https://github.com/rubocopter/kenzan-es-release/releases/download/v0.1.0-rc.3/Kenzan_ES_0.1.0-rc.3_Windows_x64.zip",
+          "asset": "Kenzan_ES_0.1.0-rc.3_Windows_x64.zip",
+          "beta": true,
+          "source": "legacy"
+        }
+      ]
     }
   ]
 }

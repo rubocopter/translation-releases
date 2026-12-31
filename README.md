@@ -17,3 +17,10 @@ Las etiquetas nuevas incluyen el proyecto, por ejemplo `apollo-justice-v0.1.0-be
 Utiliza la URL de la versión de cada proyecto en el catálogo. La versión más
 reciente del repositorio completo no identifica la de cada juego.
 Las publicaciones anteriores permanecen en sus ubicaciones originales.
+
+
+Para una nueva versión central, publica únicamente un paquete verificado y
+distribuible. Registra su etiqueta prefijada, versión, URL exacta del archivo,
+estado beta y hash en el catálogo. Conserva los enlaces anteriores. Si se incorpora
+un juego, actualiza las opciones de los tres formularios y su etiqueta de juego.
+Después sincroniza el catálogo del sitio y valida sus enlaces.
