@@ -5,15 +5,16 @@
       "slug": "apollo-justice",
       "siteSlug": "apollo-justice-ace-attorney-trilogy",
       "title": "Apollo Justice: Ace Attorney Trilogy",
-      "version": null,
-      "tag": null,
-      "releaseUrl": null,
-      "downloadUrl": null,
-      "asset": null,
+      "version": "v0.1.0-beta.1",
+      "tag": "apollo-justice-v0.1.0-beta.1",
+      "releaseUrl": "https://github.com/rubocopter/translation-releases/releases/tag/apollo-justice-v0.1.0-beta.1",
+      "downloadUrl": "https://github.com/rubocopter/translation-releases/releases/download/apollo-justice-v0.1.0-beta.1/Apollo_Justice_Espanol_v0.1.0-beta.1_Setup.exe",
+      "asset": "Apollo_Justice_Espanol_v0.1.0-beta.1_Setup.exe",
       "beta": true,
-      "source": "unpublished",
+      "source": "central",
       "nexusUrl": null,
-      "plannedTag": "apollo-justice-v0.1.0-beta.1"
+      "sha256": "75907c16c6c824401d8a714d947f12dbc8c499b2e5eb24be812201b128ecfa07",
+      "size": 89193505
     },
     {
       "slug": "chaos-child",
