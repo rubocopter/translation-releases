@@ -68,6 +68,19 @@
       "nexusUrl": "https://www.nexusmods.com/fatalframemaskofthelunareclipse/mods/23"
     },
     {
+      "slug": "gunman-contracts-stand-alone",
+      "siteSlug": "gunman-contracts-stand-alone-es",
+      "title": "Gunman Contracts: Stand Alone",
+      "version": null,
+      "tag": null,
+      "releaseUrl": null,
+      "downloadUrl": null,
+      "asset": null,
+      "beta": false,
+      "source": "external",
+      "nexusUrl": "https://www.nexusmods.com/gunmancontractsstandalone/mods/69"
+    },
+    {
       "slug": "i-am-your-beast-vr",
       "siteSlug": "i-am-your-beast-vr-es",
       "title": "I AM YOUR BEAST VR",

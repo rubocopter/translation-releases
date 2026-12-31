@@ -7,7 +7,7 @@ for(const p of c.projects){
   assert.match(p.slug,/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
   assert(!seen.has(p.slug)); seen.add(p.slug);
   assert(!sites.has(p.siteSlug)); sites.add(p.siteSlug);
-  if(p.source==='unpublished'){assert.equal(p.downloadUrl,null);continue;}
+  if(p.source==='unpublished'||p.source==='external'){assert.equal(p.downloadUrl,null);continue;}
   assert.match(p.version,/^v\d[\w.-]*$/);
   assert(p.releaseUrl?.startsWith('https://github.com/rubocopter/'));
   assert(p.releaseUrl.endsWith('/releases/tag/'+p.tag));
