@@ -26,17 +26,6 @@
       "beta": false,
       "source": "central",
       "nexusUrl": null,
-      "legacy": [
-        {
-          "version": "v1.0.1",
-          "tag": "v1.0.1",
-          "releaseUrl": "https://github.com/rubocopter/chaos-child-steam-es/releases/tag/v1.0.1",
-          "downloadUrl": "https://github.com/rubocopter/chaos-child-steam-es/releases/download/v1.0.1/CHAOS-CHILD-ES-v1.0.1-Windows.zip",
-          "asset": "CHAOS-CHILD-ES-v1.0.1-Windows.zip",
-          "beta": false,
-          "source": "legacy"
-        }
-      ],
       "sha256": "e269330b2f5493e43ca155ee29440cd365e37dff222ddaf1cffc6b26020d1837",
       "size": 220716577
     },
@@ -52,17 +41,6 @@
       "beta": false,
       "source": "central",
       "nexusUrl": "https://www.nexusmods.com/chaosheadnoah/mods/1",
-      "legacy": [
-        {
-          "version": "v1.2.2",
-          "tag": "v1.2.2",
-          "releaseUrl": "https://github.com/rubocopter/chaos-head-noah-es/releases/tag/v1.2.2",
-          "downloadUrl": "https://github.com/rubocopter/chaos-head-noah-es/releases/download/v1.2.2/CHAOS-HEAD-NOAH-ES-v1.2.2.zip",
-          "asset": "CHAOS-HEAD-NOAH-ES-v1.2.2.zip",
-          "beta": false,
-          "source": "legacy"
-        }
-      ],
       "sha256": "6081b46ea670667f7c9e46a7857b097dea40784dd763a4858b6a57e4de8a055d",
       "size": 101744425
     },
@@ -117,17 +95,6 @@
       "beta": false,
       "source": "central",
       "nexusUrl": null,
-      "legacy": [
-        {
-          "version": "v1.0.0",
-          "tag": "v1.0.0",
-          "releaseUrl": "https://github.com/rubocopter/i-am-your-beast-vr-es/releases/tag/v1.0.0",
-          "downloadUrl": "https://github.com/rubocopter/i-am-your-beast-vr-es/releases/download/v1.0.0/I-Am-Your-Beast-VR-ES-v1.0.0.zip",
-          "asset": "I-Am-Your-Beast-VR-ES-v1.0.0.zip",
-          "beta": false,
-          "source": "legacy"
-        }
-      ],
       "sha256": "c3c54498f81adb003ba9ee4c2408f79187ce47d71f7c4d6563c02cd3af58863d",
       "size": 323767
     },
@@ -143,17 +110,6 @@
       "beta": false,
       "source": "central",
       "nexusUrl": null,
-      "legacy": [
-        {
-          "version": "v1.0.0",
-          "tag": "v1.0.0",
-          "releaseUrl": "https://github.com/rubocopter/ace-attorney-trilogy-es/releases/tag/v1.0.0",
-          "downloadUrl": "https://github.com/rubocopter/ace-attorney-trilogy-es/releases/download/v1.0.0/Ace-Attorney-Trilogy-ES-v1.0.0-win-x64.zip",
-          "asset": "Ace-Attorney-Trilogy-ES-v1.0.0-win-x64.zip",
-          "beta": false,
-          "source": "legacy"
-        }
-      ],
       "sha256": "7a0ce4c56455ce85cbfc209966d38d666c5a028d0a7ec2cfa223204c432eec47",
       "size": 73797061
     },
@@ -182,17 +138,6 @@
       "beta": false,
       "source": "central",
       "nexusUrl": null,
-      "legacy": [
-        {
-          "version": "v1.0.1",
-          "tag": "v1.0.1",
-          "releaseUrl": "https://github.com/rubocopter/robotics-notes-elite-es/releases/tag/v1.0.1",
-          "downloadUrl": "https://github.com/rubocopter/robotics-notes-elite-es/releases/download/v1.0.1/ROBOTICS-NOTES-ELITE-ES-v1.0.1.zip",
-          "asset": "ROBOTICS-NOTES-ELITE-ES-v1.0.1.zip",
-          "beta": false,
-          "source": "legacy"
-        }
-      ],
       "sha256": "155c2d217b65daf839ed7f65881bf281ec82f36f2fe8b8b31fa7486594d347c0",
       "size": 9311360
     },
@@ -210,18 +155,7 @@
       "nexusUrl": null,
       "tagPrefix": "kenzan-es",
       "sha256": "f0fe524d3704221c7b056ea73d59e1a0952b0fd7da313a0a965f9423460259d7",
-      "size": 60067149,
-      "legacy": [
-        {
-          "version": "v0.1.0-rc.3",
-          "tag": "v0.1.0-rc.3",
-          "releaseUrl": "https://github.com/rubocopter/kenzan-es-release/releases/tag/v0.1.0-rc.3",
-          "downloadUrl": "https://github.com/rubocopter/kenzan-es-release/releases/download/v0.1.0-rc.3/Kenzan_ES_0.1.0-rc.3_Windows_x64.zip",
-          "asset": "Kenzan_ES_0.1.0-rc.3_Windows_x64.zip",
-          "beta": true,
-          "source": "legacy"
-        }
-      ]
+      "size": 60067149
     }
   ]
 }
