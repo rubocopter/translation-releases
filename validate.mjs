@@ -23,4 +23,4 @@ for(const kind of ['translation','interface','installation']){
   for(const p of c.projects) assert(y.includes(JSON.stringify(p.slug)));
   for(const id of ['project','version','scene','reproduction','screenshot']) assert(y.includes('id: '+id));
 }
-console.log('Catalog and issue forms valid:',c.projects.length);
+console.log('Catálogo y formularios válidos:',c.projects.length);
