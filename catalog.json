@@ -21,26 +21,52 @@
       "siteSlug": "chaos-child-es",
       "title": "CHAOS;CHILD",
       "version": "v1.0.1",
-      "tag": "v1.0.1",
-      "releaseUrl": "https://github.com/rubocopter/chaos-child-steam-es/releases/tag/v1.0.1",
-      "downloadUrl": "https://github.com/rubocopter/chaos-child-steam-es/releases/download/v1.0.1/CHAOS-CHILD-ES-v1.0.1-Windows.zip",
+      "tag": "chaos-child-v1.0.1",
+      "releaseUrl": "https://github.com/rubocopter/translation-releases/releases/tag/chaos-child-v1.0.1",
+      "downloadUrl": "https://github.com/rubocopter/translation-releases/releases/download/chaos-child-v1.0.1/CHAOS-CHILD-ES-v1.0.1-Windows.zip",
       "asset": "CHAOS-CHILD-ES-v1.0.1-Windows.zip",
       "beta": false,
-      "source": "legacy",
-      "nexusUrl": null
+      "source": "central",
+      "nexusUrl": null,
+      "legacy": [
+        {
+          "version": "v1.0.1",
+          "tag": "v1.0.1",
+          "releaseUrl": "https://github.com/rubocopter/chaos-child-steam-es/releases/tag/v1.0.1",
+          "downloadUrl": "https://github.com/rubocopter/chaos-child-steam-es/releases/download/v1.0.1/CHAOS-CHILD-ES-v1.0.1-Windows.zip",
+          "asset": "CHAOS-CHILD-ES-v1.0.1-Windows.zip",
+          "beta": false,
+          "source": "legacy"
+        }
+      ],
+      "sha256": "e269330b2f5493e43ca155ee29440cd365e37dff222ddaf1cffc6b26020d1837",
+      "size": 220716577
     },
     {
       "slug": "chaos-head-noah",
       "siteSlug": "chaos-head-noah-es",
       "title": "CHAOS;HEAD NOAH",
       "version": "v1.2.2",
-      "tag": "v1.2.2",
-      "releaseUrl": "https://github.com/rubocopter/chaos-head-noah-es/releases/tag/v1.2.2",
-      "downloadUrl": "https://github.com/rubocopter/chaos-head-noah-es/releases/download/v1.2.2/CHAOS-HEAD-NOAH-ES-v1.2.2.zip",
+      "tag": "chaos-head-noah-v1.2.2",
+      "releaseUrl": "https://github.com/rubocopter/translation-releases/releases/tag/chaos-head-noah-v1.2.2",
+      "downloadUrl": "https://github.com/rubocopter/translation-releases/releases/download/chaos-head-noah-v1.2.2/CHAOS-HEAD-NOAH-ES-v1.2.2.zip",
       "asset": "CHAOS-HEAD-NOAH-ES-v1.2.2.zip",
       "beta": false,
-      "source": "legacy",
-      "nexusUrl": "https://www.nexusmods.com/chaosheadnoah/mods/1"
+      "source": "central",
+      "nexusUrl": "https://www.nexusmods.com/chaosheadnoah/mods/1",
+      "legacy": [
+        {
+          "version": "v1.2.2",
+          "tag": "v1.2.2",
+          "releaseUrl": "https://github.com/rubocopter/chaos-head-noah-es/releases/tag/v1.2.2",
+          "downloadUrl": "https://github.com/rubocopter/chaos-head-noah-es/releases/download/v1.2.2/CHAOS-HEAD-NOAH-ES-v1.2.2.zip",
+          "asset": "CHAOS-HEAD-NOAH-ES-v1.2.2.zip",
+          "beta": false,
+          "source": "legacy"
+        }
+      ],
+      "sha256": "6081b46ea670667f7c9e46a7857b097dea40784dd763a4858b6a57e4de8a055d",
+      "size": 101744425
     },
     {
       "slug": "fatal-frame-mobw",
@@ -86,26 +112,52 @@
       "siteSlug": "i-am-your-beast-vr-es",
       "title": "I AM YOUR BEAST VR",
       "version": "v1.0.0",
-      "tag": "v1.0.0",
-      "releaseUrl": "https://github.com/rubocopter/i-am-your-beast-vr-es/releases/tag/v1.0.0",
-      "downloadUrl": "https://github.com/rubocopter/i-am-your-beast-vr-es/releases/download/v1.0.0/I-Am-Your-Beast-VR-ES-v1.0.0.zip",
+      "tag": "i-am-your-beast-vr-v1.0.0",
+      "releaseUrl": "https://github.com/rubocopter/translation-releases/releases/tag/i-am-your-beast-vr-v1.0.0",
+      "downloadUrl": "https://github.com/rubocopter/translation-releases/releases/download/i-am-your-beast-vr-v1.0.0/I-Am-Your-Beast-VR-ES-v1.0.0.zip",
       "asset": "I-Am-Your-Beast-VR-ES-v1.0.0.zip",
       "beta": false,
-      "source": "legacy",
-      "nexusUrl": null
+      "source": "central",
+      "nexusUrl": null,
+      "legacy": [
+        {
+          "version": "v1.0.0",
+          "tag": "v1.0.0",
+          "releaseUrl": "https://github.com/rubocopter/i-am-your-beast-vr-es/releases/tag/v1.0.0",
+          "downloadUrl": "https://github.com/rubocopter/i-am-your-beast-vr-es/releases/download/v1.0.0/I-Am-Your-Beast-VR-ES-v1.0.0.zip",
+          "asset": "I-Am-Your-Beast-VR-ES-v1.0.0.zip",
+          "beta": false,
+          "source": "legacy"
+        }
+      ],
+      "sha256": "c3c54498f81adb003ba9ee4c2408f79187ce47d71f7c4d6563c02cd3af58863d",
+      "size": 323767
     },
     {
       "slug": "phoenix-wright-ace-attorney-trilogy",
       "siteSlug": "phoenix-wright-ace-attorney-trilogy-es",
       "title": "Phoenix Wright: Ace Attorney Trilogy",
       "version": "v1.0.0",
-      "tag": "v1.0.0",
-      "releaseUrl": "https://github.com/rubocopter/ace-attorney-trilogy-es/releases/tag/v1.0.0",
-      "downloadUrl": "https://github.com/rubocopter/ace-attorney-trilogy-es/releases/download/v1.0.0/Ace-Attorney-Trilogy-ES-v1.0.0-win-x64.zip",
+      "tag": "phoenix-wright-ace-attorney-trilogy-v1.0.0",
+      "releaseUrl": "https://github.com/rubocopter/translation-releases/releases/tag/phoenix-wright-ace-attorney-trilogy-v1.0.0",
+      "downloadUrl": "https://github.com/rubocopter/translation-releases/releases/download/phoenix-wright-ace-attorney-trilogy-v1.0.0/Ace-Attorney-Trilogy-ES-v1.0.0-win-x64.zip",
       "asset": "Ace-Attorney-Trilogy-ES-v1.0.0-win-x64.zip",
       "beta": false,
-      "source": "legacy",
-      "nexusUrl": null
+      "source": "central",
+      "nexusUrl": null,
+      "legacy": [
+        {
+          "version": "v1.0.0",
+          "tag": "v1.0.0",
+          "releaseUrl": "https://github.com/rubocopter/ace-attorney-trilogy-es/releases/tag/v1.0.0",
+          "downloadUrl": "https://github.com/rubocopter/ace-attorney-trilogy-es/releases/download/v1.0.0/Ace-Attorney-Trilogy-ES-v1.0.0-win-x64.zip",
+          "asset": "Ace-Attorney-Trilogy-ES-v1.0.0-win-x64.zip",
+          "beta": false,
+          "source": "legacy"
+        }
+      ],
+      "sha256": "7a0ce4c56455ce85cbfc209966d38d666c5a028d0a7ec2cfa223204c432eec47",
+      "size": 73797061
     },
     {
       "slug": "robotics-notes-dash",
@@ -125,13 +177,26 @@
       "siteSlug": "robotics-notes-elite-es",
       "title": "ROBOTICS;NOTES ELITE",
       "version": "v1.0.1",
-      "tag": "v1.0.1",
-      "releaseUrl": "https://github.com/rubocopter/robotics-notes-elite-es/releases/tag/v1.0.1",
-      "downloadUrl": "https://github.com/rubocopter/robotics-notes-elite-es/releases/download/v1.0.1/ROBOTICS-NOTES-ELITE-ES-v1.0.1.zip",
+      "tag": "robotics-notes-elite-v1.0.1",
+      "releaseUrl": "https://github.com/rubocopter/translation-releases/releases/tag/robotics-notes-elite-v1.0.1",
+      "downloadUrl": "https://github.com/rubocopter/translation-releases/releases/download/robotics-notes-elite-v1.0.1/ROBOTICS-NOTES-ELITE-ES-v1.0.1.zip",
       "asset": "ROBOTICS-NOTES-ELITE-ES-v1.0.1.zip",
       "beta": false,
-      "source": "legacy",
-      "nexusUrl": null
+      "source": "central",
+      "nexusUrl": null,
+      "legacy": [
+        {
+          "version": "v1.0.1",
+          "tag": "v1.0.1",
+          "releaseUrl": "https://github.com/rubocopter/robotics-notes-elite-es/releases/tag/v1.0.1",
+          "downloadUrl": "https://github.com/rubocopter/robotics-notes-elite-es/releases/download/v1.0.1/ROBOTICS-NOTES-ELITE-ES-v1.0.1.zip",
+          "asset": "ROBOTICS-NOTES-ELITE-ES-v1.0.1.zip",
+          "beta": false,
+          "source": "legacy"
+        }
+      ],
+      "sha256": "155c2d217b65daf839ed7f65881bf281ec82f36f2fe8b8b31fa7486594d347c0",
+      "size": 9311360
     },
     {
       "slug": "yakuza-kenzan",
