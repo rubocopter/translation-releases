@@ -68,7 +68,9 @@
       "asset": "FATAL-FRAME-MOBW-ES-v0.1.0.zip",
       "beta": true,
       "source": "legacy",
-      "nexusUrl": "https://www.nexusmods.com/fatalframemaidenofblackwater/mods/37"
+      "nexusUrl": "https://www.nexusmods.com/fatalframemaidenofblackwater/mods/37",
+      "sha256": "a0549ea51e32754dd42968149cf4f59544b757ba67274e400eed5e9c860fdedf",
+      "size": 79743152
     },
     {
       "slug": "fatal-frame-mol",
@@ -81,7 +83,9 @@
       "asset": "FATAL-FRAME-MOL-ES-Setup.exe",
       "beta": false,
       "source": "legacy",
-      "nexusUrl": "https://www.nexusmods.com/fatalframemaskofthelunareclipse/mods/23"
+      "nexusUrl": "https://www.nexusmods.com/fatalframemaskofthelunareclipse/mods/23",
+      "sha256": "bcff4b18d75c72a632782dd67ff93d66b35d2d7aabd7f50a6f29edc8a7b5abf6",
+      "size": 36751603
     },
     {
       "slug": "gunman-contracts-stand-alone",
@@ -161,7 +165,9 @@
       "asset": "DaSH-ES-v0.1.0-beta.1.zip",
       "beta": true,
       "source": "legacy",
-      "nexusUrl": null
+      "nexusUrl": null,
+      "sha256": "8155db5b5ed115d010ce9461746488887743cb796ebddd4d445232f2fe2efafc",
+      "size": 570379892
     },
     {
       "slug": "robotics-notes-elite",
