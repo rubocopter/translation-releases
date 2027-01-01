@@ -74,29 +74,40 @@
       "slug": "gunman-contracts-stand-alone",
       "siteSlug": "gunman-contracts-stand-alone-es",
       "title": "Gunman Contracts: Stand Alone",
-      "version": null,
-      "tag": null,
-      "releaseUrl": null,
-      "downloadUrl": null,
-      "asset": null,
-      "beta": false,
-      "source": "external",
-      "nexusUrl": "https://www.nexusmods.com/gunmancontractsstandalone/mods/69"
+      "version": "v1.0.0",
+      "tag": "gunman-contracts-stand-alone-v1.0.0",
+      "releaseUrl": "https://github.com/rubocopter/translation-releases/releases/tag/gunman-contracts-stand-alone-v1.0.0",
+      "downloadUrl": "https://github.com/rubocopter/translation-releases/releases/download/gunman-contracts-stand-alone-v1.0.0/Gunman-Contracts-Stand-Alone-ES-v1.0.0.zip",
+      "asset": "Gunman-Contracts-Stand-Alone-ES-v1.0.0.zip",
+      "beta": true,
+      "source": "central",
+      "nexusUrl": "https://www.nexusmods.com/gunmancontractsstandalone/mods/69",
+      "sha256": "02066fab328daa8c52197992f8c29406322b400ce4372f0ba48a0e34aa569955",
+      "size": 98970
     },
     {
       "slug": "i-am-your-beast-vr",
       "siteSlug": "i-am-your-beast-vr-es",
       "title": "I AM YOUR BEAST VR",
-      "version": "v1.0.0",
-      "tag": "i-am-your-beast-vr-v1.0.0",
-      "releaseUrl": "https://github.com/rubocopter/translation-releases/releases/tag/i-am-your-beast-vr-v1.0.0",
-      "downloadUrl": "https://github.com/rubocopter/translation-releases/releases/download/i-am-your-beast-vr-v1.0.0/I-Am-Your-Beast-VR-ES-v1.0.0.zip",
-      "asset": "I-Am-Your-Beast-VR-ES-v1.0.0.zip",
-      "beta": false,
+      "version": "v1.0.1",
+      "tag": "i-am-your-beast-vr-v1.0.1",
+      "releaseUrl": "https://github.com/rubocopter/translation-releases/releases/tag/i-am-your-beast-vr-v1.0.1",
+      "downloadUrl": "https://github.com/rubocopter/translation-releases/releases/download/i-am-your-beast-vr-v1.0.1/I-Am-Your-Beast-VR-ES-v1.0.1-Setup.exe",
+      "asset": "I-Am-Your-Beast-VR-ES-v1.0.1-Setup.exe",
+      "beta": true,
       "source": "central",
       "nexusUrl": null,
-      "sha256": "c3c54498f81adb003ba9ee4c2408f79187ce47d71f7c4d6563c02cd3af58863d",
-      "size": 323767
+      "sha256": "455b7627bdb8a36cf3a4570c33ccc84e51897edc8d495f44e69f30cb71ff2f38",
+      "size": 408576,
+      "legacy": [
+        {
+          "version": "v1.0.0",
+          "tag": "i-am-your-beast-vr-v1.0.0",
+          "releaseUrl": "https://github.com/rubocopter/translation-releases/releases/tag/i-am-your-beast-vr-v1.0.0",
+          "downloadUrl": "https://github.com/rubocopter/translation-releases/releases/download/i-am-your-beast-vr-v1.0.0/I-Am-Your-Beast-VR-ES-v1.0.0.zip",
+          "asset": "I-Am-Your-Beast-VR-ES-v1.0.0.zip"
+        }
+      ]
     },
     {
       "slug": "phoenix-wright-ace-attorney-trilogy",
