@@ -153,6 +153,21 @@
       "size": 9311360
     },
     {
+      "slug": "tyrion-cuthbert",
+      "siteSlug": "tyrion-cuthbert-es",
+      "title": "Tyrion Cuthbert: Attorney of the Arcane",
+      "version": "v0.1.0-beta.1",
+      "tag": "tyrion-cuthbert-v0.1.0-beta.1",
+      "releaseUrl": "https://github.com/rubocopter/translation-releases/releases/tag/tyrion-cuthbert-v0.1.0-beta.1",
+      "downloadUrl": "https://github.com/rubocopter/translation-releases/releases/download/tyrion-cuthbert-v0.1.0-beta.1/Tyrion-Cuthbert-ES-v0.1.0-beta.1-Setup.exe",
+      "asset": "Tyrion-Cuthbert-ES-v0.1.0-beta.1-Setup.exe",
+      "beta": true,
+      "source": "central",
+      "nexusUrl": null,
+      "sha256": "623f9f86b7be01dbe2add680b38af55609ddcb205c3ad8ea730395726eaa59d5",
+      "size": 33291776
+    },
+    {
       "slug": "yakuza-kenzan",
       "siteSlug": "yakuza-kenzan-es",
       "title": "Yakuza Kenzan",

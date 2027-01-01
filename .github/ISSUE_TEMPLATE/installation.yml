@@ -23,6 +23,7 @@ body:
         - "phoenix-wright-ace-attorney-trilogy"
         - "robotics-notes-dash"
         - "robotics-notes-elite"
+        - "tyrion-cuthbert"
         - "yakuza-kenzan"
     validations:
       required: true
