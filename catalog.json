@@ -2,6 +2,19 @@
   "schemaVersion": 1,
   "projects": [
     {
+      "slug": "ai-the-somnium-files-nirvana-initiative",
+      "siteSlug": "ai-the-somnium-files-nirvana-initiative-es",
+      "title": "AI: THE SOMNIUM FILES - nirvanA Initiative",
+      "beta": false,
+      "source": "review",
+      "nexusUrl": null,
+      "version": null,
+      "tag": null,
+      "releaseUrl": null,
+      "downloadUrl": null,
+      "asset": null
+    },
+    {
       "slug": "apollo-justice",
       "siteSlug": "apollo-justice-ace-attorney-trilogy",
       "title": "Apollo Justice: Ace Attorney Trilogy",
@@ -110,6 +123,19 @@
       ]
     },
     {
+      "slug": "no-sleep-for-kaname-date",
+      "siteSlug": "no-sleep-for-kaname-date-es",
+      "title": "No Sleep For Kaname Date - From AI: THE SOMNIUM FILES",
+      "beta": false,
+      "source": "review",
+      "nexusUrl": null,
+      "version": null,
+      "tag": null,
+      "releaseUrl": null,
+      "downloadUrl": null,
+      "asset": null
+    },
+    {
       "slug": "phoenix-wright-ace-attorney-trilogy",
       "siteSlug": "phoenix-wright-ace-attorney-trilogy-es",
       "title": "Phoenix Wright: Ace Attorney Trilogy",
@@ -151,6 +177,19 @@
       "nexusUrl": null,
       "sha256": "155c2d217b65daf839ed7f65881bf281ec82f36f2fe8b8b31fa7486594d347c0",
       "size": 9311360
+    },
+    {
+      "slug": "the-great-ace-attorney-chronicles",
+      "siteSlug": "the-great-ace-attorney-chronicles-es",
+      "title": "The Great Ace Attorney Chronicles",
+      "beta": false,
+      "source": "review",
+      "nexusUrl": null,
+      "version": null,
+      "tag": null,
+      "releaseUrl": null,
+      "downloadUrl": null,
+      "asset": null
     },
     {
       "slug": "tyrion-cuthbert",

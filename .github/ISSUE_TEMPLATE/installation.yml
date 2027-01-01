@@ -13,6 +13,7 @@ body:
     attributes:
       label: Proyecto
       options:
+        - "ai-the-somnium-files-nirvana-initiative"
         - "apollo-justice"
         - "chaos-child"
         - "chaos-head-noah"
@@ -20,9 +21,11 @@ body:
         - "fatal-frame-mol"
         - "gunman-contracts-stand-alone"
         - "i-am-your-beast-vr"
+        - "no-sleep-for-kaname-date"
         - "phoenix-wright-ace-attorney-trilogy"
         - "robotics-notes-dash"
         - "robotics-notes-elite"
+        - "the-great-ace-attorney-chronicles"
         - "tyrion-cuthbert"
         - "yakuza-kenzan"
     validations:
